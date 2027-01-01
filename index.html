@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MOHAMED SABRI AL-DEIP | Financial Reporting &amp; BI Analyst</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Plus+Jakarta+Sans:wght@700;800&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:16px/1.65 Inter,sans-serif;background:#F8FAFC;color:#0F172A}
+h1,h2,h3,.num{font-family:'Plus Jakarta Sans',sans-serif;line-height:1.25}
+a{color:#2563EB;text-decoration:none}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #E2E8F0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:14px 5%}
+nav div{display:flex;gap:18px;flex-wrap:wrap}
+section,footer{max-width:1120px;margin:auto;padding:56px 20px;scroll-margin-top:70px}
+h1{font-size:clamp(30px,5vw,46px)}
+h2{font-size:28px;margin-bottom:22px}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.card{background:#fff;border:1px solid #E2E8F0;border-radius:14px;padding:24px;box-shadow:0 4px 16px #0f172a0d}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;border:1px solid #2563EB;font-weight:600;margin:14px 10px 0 0}
+.primary{background:#2563EB;color:#fff}
+.num{font-size:34px;font-weight:800;color:#059669}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.badge{background:#F8FAFC;border:1px solid #E2E8F0;border-radius:8px;padding:8px 14px;font-size:13px}
+.badge b{display:block;font-size:20px;color:#059669}
+.project{margin-bottom:32px}
+.shot{width:100%;aspect-ratio:16/9;object-fit:contain;background:#0F172A;border-radius:10px;cursor:zoom-in}
+.thumbs{display:flex;gap:8px;overflow-x:auto;margin:10px 0 20px}
+.thumbs button{border:1px solid #E2E8F0;background:#fff;border-radius:6px;padding:6px 12px;white-space:nowrap;cursor:pointer}
+.thumbs button.on{background:#2563EB;color:#fff}
+h4{color:#2563EB;margin-bottom:4px}
+dialog{margin:auto;border:0;padding:0;max-width:96vw;background:none}
+dialog img{display:block;max-width:96vw;max-height:92vh}
+dialog::backdrop{background:#0f172ae6}
+nav{background:#0F172A;border-bottom:1px solid #334155;color:#fff}
+nav a{color:#CBD5E1}nav a:hover{color:#38BDF8}
+.hero{background:radial-gradient(circle at 85% 10%,#1E3A8A66,transparent 55%),linear-gradient(135deg,#0F172A,#152238);color:#fff}
+.hero section{padding-top:72px;padding-bottom:72px;align-items:center}
+.hero h3{color:#38BDF8}
+.hero .card{background:rgba(30,41,59,.7);border-color:#334155;backdrop-filter:blur(8px)}
+.hero .num{color:#38BDF8}.hero .card .grid>div:nth-child(even) .num{color:#34D399}
+.hero .btn:not(.primary),.cta .btn:not(.primary){color:#fff;border-color:#64748B}
+.thumbs button{border-radius:999px;background:#F1F5F9;color:#0F172A;font:600 13px Inter,sans-serif}
+.thumbs button.on{background:#0F172A;border-color:#0F172A;color:#fff}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.story>div{background:#F8FAFC;border:1px solid #E2E8F0;border-radius:10px;padding:16px}
+.story h4{color:#0F172A}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pills span{background:#EFF6FF;border:1px solid #BFDBFE;color:#1D4ED8;border-radius:999px;padding:5px 13px;font-size:14px;font-weight:600}
+.cta{background:#0F172A;color:#fff;border-radius:18px;padding:40px 28px;text-align:center}
+@media(max-width:700px){.story{grid-template-columns:1fr}}
+#lang{background:none;border:1px solid #64748B;color:#fff;border-radius:999px;padding:2px 16px;cursor:pointer;font:600 14px 'IBM Plex Sans Arabic',Inter,sans-serif}
+#lang:hover{border-color:#38BDF8;color:#38BDF8}
+.btn{margin:14px 0 0;margin-inline-end:10px}
+.badge b,.num{direction:ltr;unicode-bidi:isolate}
+html[lang=ar] body,html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3,html[lang=ar] h4,html[lang=ar] .num,html[lang=ar] .thumbs button{font-family:'IBM Plex Sans Arabic',sans-serif}
+html[lang=ar] .badge b,html[lang=ar] .num{text-align:right}
+.hero section{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.hero section>*{min-width:0}
+.hero h1{font-size:clamp(28px,4vw,42px)}
+.hero p{line-height:1.75;max-width:580px}
+.hero .card .grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.hero .card .grid>div{min-width:0;overflow-wrap:break-word}
+@media(max-width:850px){.hero section{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style id="fix-v2">
+.hero section{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.hero section>*,.story>*,.project,.project>*{min-width:0;max-width:100%}
+.hero h1{font-size:clamp(28px,4vw,42px)}
+.hero p{line-height:1.75;max-width:580px}
+.hero .card .grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.story{grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+.hero .card .grid>div,.story>div{overflow-wrap:anywhere}
+@media(max-width:850px){.hero section{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.story{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<nav><b>MOHAMED SABRI AL-DEIP</b><div><a href="#cases">Case Studies</a><a href="#method">Methodology</a><a href="#skills">Skills</a><a href="#contact">Contact</a><button id="lang" type="button">عربي</button></div></nav>
+
+<div class="hero"><section class="grid">
+<div>
+<h1>MOHAMED SABRI AL-DEIP</h1>
+<h3 style="margin:10px 0">Financial Reporting &amp; BI Analyst | E-Commerce &amp; Retail Analytics</h3>
+<p>I combine 13+ years in enterprise IT systems with 4+ years of MIS reporting to turn omnichannel retail and supply chain data into executive financial reports, margin analysis and budget control, using Power BI, SQL, DAX and Python. Because I understand the systems behind the numbers, I reconcile the data before I report it.</p>
+<a class="btn primary" href="#cases">Explore Case Studies</a><a class="btn" href="Mohamed_Sabri_AlDeip_CV.pdf" download target="_blank">Download CV</a>
+</div>
+<div class="card">
+<h3>Executive KPI Summary</h3>
+<div class="grid" style="grid-template-columns:1fr 1fr;margin-top:14px">
+<div><div class="num">13+</div>Years Enterprise IT &amp; MIS</div>
+<div><div class="num">93%</div>EBITDA Forecast Accuracy (monthly, simulated dashboard)</div>
+<div><div class="num">40%</div>Reporting Automation</div>
+<div><div class="num">100%</div>ERP Data Reconciliation</div>
+</div></div>
+</section></div>
+
+<section id="cases"><h2>Executive Case Studies</h2><div id="list"></div></section>
+
+<section id="method"><h2>Data Integrity &amp; Governance Methodology</h2>
+<div class="grid">
+<div class="card"><h3>1. Reconcile</h3><p>Match totals against the ERP and general ledger, and investigate every gap before modeling.</p></div>
+<div class="card"><h3>2. Model</h3><p>Build a star schema with clear facts, dimensions, relationships and a single date table.</p></div>
+<div class="card"><h3>3. Report</h3><p>Define measures once, validate them against source figures, then design the dashboard.</p></div>
+</div></section>
+
+<section id="skills"><h2>Core Competencies</h2>
+<div class="grid">
+<div class="card"><h3>Financial &amp; Commercial Analytics</h3><div class="pills"><span>FP&amp;A</span><span>Budget vs. Actual</span><span>Variance Analysis</span><span>Unit Economics</span><span>Retail KPIs</span><span>Credit Risk</span></div></div>
+<div class="card"><h3>BI &amp; Data Engineering</h3><div class="pills"><span>Power BI</span><span>Advanced DAX</span><span>Power Query (M)</span><span>SQL Server</span><span>Python</span><span>ERP Data Integration</span></div></div>
+</div></section>
+
+<footer id="contact"><div class="cta"><h2>Let's Talk About Your Numbers</h2>
+<p>Hiring for a Financial Analysis, FP&amp;A or Business Intelligence role? I would welcome a conversation about how I can support your reporting and decision-making.</p>
+<a class="btn" href="https://www.linkedin.com/in/mohamed-sabri-aldeip">LinkedIn</a><a class="btn" href="https://github.com/mohamed-sabri-analyst">GitHub</a><a class="btn" href="mailto:m_sabry91@hotmail.com">Email</a><a class="btn primary" href="Mohamed_Sabri_AlDeip_CV.pdf" download target="_blank">Download CV</a>
+</div>
+<p style="margin-top:24px;text-align:center">© 2026 MOHAMED SABRI AL-DEIP</p></footer>
+
+<dialog id="box"><img alt=""></dialog>
+<script>
+const P=[
+{r:'Masar_Delivery_Analytics',t:'Masar – Delivery Profitability & Quick-Commerce Analytics',
+s:'Growth is easy to celebrate. Profitable growth is harder to prove. (Unofficial case study. Built on synthetic data with designed patterns.)',
+d:'Masar',
+i:['Commercial','Budget vs Actual','Delivery'],
+k:[['QAR 389K','Total Sales (-1.9% vs budget)'],['QAR 136.93','Avg Basket'],['QAR 36K','Total Margin (33.8% of revenue)'],['70.1%','On-Time Rate (avg 6.9 min late)']],
+c:['Prove whether delivery and quick-commerce growth is really profitable, by linking operational and commercial performance to budget variance.',
+'A unified Power BI model combining order and delivery operations, commercial margins and budget across Doha zones.',
+'(1) On-time delivery falls from about 90% in the morning to 45% in the evening.<br>(2) 20% and 30% discounts turn average order margin negative.<br>(3) Sales are 1.9% below budget, driven mainly by order volume rather than basket size.',
+'(1) Target preparation time at the slowest stores during peak hours.<br>(2) Set a margin floor before approving deep discounts.<br>(3) Track budget variance by order volume and basket value separately.'],
+link:''},
+{r:'qmart-retail-intelligence',t:'QMart Retail Intelligence',s:'Omnichannel retail: sales, branches, inventory and margin (Simulated Retail Dataset)',d:'QMart Retail Intelligence',
+i:['Executive Overview','Home','Sales & Product Performance','Store & Regional Performance','Customer Analytics','Operations'],
+k:[['QAR 1,966.7M','Revenue 2021–2025'],['QAR 708.2M','Gross Profit 2021–2025'],['36.0%','Gross Margin'],['QAR 3,278','Average Order Value'],['98.7%','Repeat Rate'],['44.6%','Top 20% Customer Share'],['625','Low-Stock Items']],
+c:['Give retail leadership one view of revenue, margin, branch performance, returns and stock risk.','Star-schema retail model covering sales, stores, products, employees, returns and inventory.','Over 2021–2025 the business generated QAR 1,966.7M revenue and QAR 708.2M gross profit. 2025 revenue was QAR 490.1M (+11.5% YoY), 98.0% of the 500M target.','Prioritize replenishment of low-stock lines, address the leading return reasons, and review branches lagging on revenue.'],link:''},
+{r:'ABML_FPA_Project',t:'ABML FP&A Project',s:'Cost control for logistics and supply chain, the backbone of e-commerce (Simulated QAR Dataset, FY2025)',d:'ABML_FPA_Project',
+i:['P&L','Variance','Cost Control','Capex','Working Capital'],
+k:[['29.6%','EBITDA Margin'],['71.1 days','DSO'],['93.1%','EBITDA Forecast Accuracy']],
+c:['Explain why EBITDA missed budget and where cash is tied up.','FP&A model linking P&L, budget, capex, cash flow, receivables and payables.','Revenue QAR 1,058.3M (+9.0% YoY), gross margin 47.9%, EBITDA QAR 313.1M (+12.7%), Net Profit QAR 168.9M. DPO 52.7 days; closing cash QAR 460.4M.','Target cost of services, the main driver of the EBITDA gap, and tighten collections on the largest overdue accounts.'],link:''},
+{r:'Financial',t:'Enterprise Financial Suite',s:'Accounting profit versus operating cash pressure (Simulated Enterprise Dataset)',d:'Enterprise Financial Suite',
+i:['Executive P&L Overview','Budget vs. Actual','Cash Flow & Runway','AR Aging & Collections'],
+k:[['$3.50M','EBITDA (23.5% margin)'],['-$771.4K','Operating Cash Flow'],['65%','AR over 91 days']],
+c:['The business reports an accounting profit while operating cash is negative and receivables are ageing.','Model linking P&L, budget, cash flow and receivables, with DAX measures for variance and AR aging.','Revenue $14.88M (-13.2% in 2025), gross margin 60.8%, pre-tax profit $3.32M (22.3%). Costs $11.62M vs $11.63M budget (-0.15%, $17.2K saved, 7 accounts over). Net cash flow -$287.6K; $834K of $1.27M receivables is over 91 days; average days to pay 30.5.','Escalate the 91+ day balances first, set credit holds for repeat late payers, and review cash flow alongside profit every month.'],link:''},
+{r:'GHB_Banking_Project',t:'GHB Banking: Credit Risk & Analytics',s:'Credit risk skills relevant to FinTech and BNPL (fictional bank, simulated data, QAR)',d:'GHB_Banking',
+i:['Executive Overview','Credit Risk','Compliance','Retail Ops','Branch P&L','Investments'],
+k:[['QAR 1,274.5M','Total Revenue 2025 (+11.0% YoY)'],['QAR 1,757.3M','Gross Loans 2025 (+13.0% YoY)'],['2.93%','NPL Ratio 2025'],['QAR 2,124.1M','AUM 2025']],
+c:['Monitor loan quality, provisioning, AML alerts and branch profitability in one platform.','Star schema with loan snapshots and IFRS 9 stages; DAX for NPL, coverage, new NPL inflow and SLA compliance.','The 2025 NPL ratio closed at 2.93%, up 1.31 points year on year. In the 2023 credit risk view, SME finance had the highest NPL ratio (2.49%) and home finance the lowest (0.79%).','Tighten SME underwriting and monitoring, and watch Stage 2 movement as an early warning.'],link:''}
+];
+const H=['🎯 1. Business Challenge','🗂️ 2. Data Architecture & Modeling','📈 3. Financial & Commercial Impact','✅ 4. Actionable Recommendations'];
+const src=(p,n)=>encodeURIComponent(p.d)+'/'+encodeURIComponent(n)+'.png';
+const box=document.getElementById('box'),big=box.querySelector('img');
+box.onclick=()=>box.close();
+for(const p of P){
+const e=document.createElement('article');e.className='card project';
+e.innerHTML=`<h3>${p.t}</h3><p>${p.s}</p>
+<div class="badges">${p.k.map(k=>`<div class="badge"><b>${k[0]}</b>${k[1]}</div>`).join('')}</div>
+<img class="shot" loading="lazy" src="${src(p,p.i[0])}" alt="${p.t} - ${p.i[0]}">
+<div class="thumbs">${p.i.map((n,j)=>`<button class="${j?'':'on'}">${n.replace(' & Runway','')}</button>`).join('')}</div>
+<div class="story">${p.c.map((c,j)=>`<div><h4>${H[j]}</h4><p>${c}</p></div>`).join('')}</div>
+<!-- Replace href="#" with the Power BI Service link -->
+<a class="btn primary" href="#" onclick="if(this.getAttribute('href')==='#')return false" title="Link coming soon">Watch Interactive Demo</a><a class="btn" href="https://github.com/mohamed-sabri-analyst/${p.r}">View DAX &amp; Documentation</a>`;
+const img=e.querySelector('.shot'),bs=e.querySelectorAll('.thumbs button');
+bs.forEach((b,j)=>b.onclick=()=>{bs.forEach(x=>x.classList.remove('on'));b.classList.add('on');img.src=src(p,p.i[j]);img.alt=p.t+' - '+p.i[j]});
+img.onclick=()=>{big.src=img.src;big.alt=img.alt;box.showModal()};
+document.getElementById('list').appendChild(e);
+}
+</script>
+<script>
+const AR={'Download CV':'تحميل السيرة الذاتية',
+'Masar – Delivery Profitability & Quick-Commerce Analytics':'مسار – ربحية التوصيل وتحليلات التجارة السريعة',
+'Growth is easy to celebrate. Profitable growth is harder to prove. (Unofficial case study. Built on synthetic data with designed patterns.)':'الاحتفال بالنمو سهل، أما إثبات أنه نمو مربح فأصعب. (دراسة حالة غير رسمية مبنية على بيانات اصطناعية بأنماط مصممة.)',
+'Total Sales (-1.9% vs budget)':'إجمالي المبيعات (أقل من الموازنة بنسبة 1.9%)',
+'Avg Basket':'متوسط قيمة السلة (Avg Basket)',
+'Total Margin (33.8% of revenue)':'إجمالي الربح (33.8% من الإيرادات)',
+'On-Time Rate (avg 6.9 min late)':'التسليم في الموعد (متوسط التأخير 6.9 دقائق)',
+'Commercial':'الأداء التجاري',
+'Budget vs Actual':'الموازنة مقابل الفعلي',
+'Delivery':'التوصيل',
+'Prove whether delivery and quick-commerce growth is really profitable, by linking operational and commercial performance to budget variance.':'إثبات الربحية الحقيقية للنمو في قطاع التوصيل والتجارة السريعة عبر ربط الأداء التشغيلي والتجاري بانحرافات الموازنة.',
+'A unified Power BI model combining order and delivery operations, commercial margins and budget across Doha zones.':'نموذج تحليلي موحد في Power BI يدمج بيانات الطلبات والتوصيل والهوامش التجارية والموازنة عبر مناطق الدوحة.',
+'(1) On-time delivery falls from about 90% in the morning to 45% in the evening.':'(1) يتراجع التسليم في الموعد من نحو 90% صباحاً إلى 45% مساءً.',
+'(2) 20% and 30% discounts turn average order margin negative.':'(2) خصومات 20% و30% تحوّل متوسط ربح الطلب إلى خسارة.',
+'(3) Sales are 1.9% below budget, driven mainly by order volume rather than basket size.':'(3) المبيعات أقل من الموازنة بنسبة 1.9%، بسبب انخفاض عدد الطلبات أساساً لا قيمة السلة.',
+'(1) Target preparation time at the slowest stores during peak hours.':'(1) استهداف زمن التحضير في المتاجر الأبطأ خلال ساعات الذروة.',
+'(2) Set a margin floor before approving deep discounts.':'(2) وضع حد أدنى للهامش (Margin Floor) قبل الموافقة على الخصومات العميقة.',
+'(3) Track budget variance by order volume and basket value separately.':'(3) تتبع انحراف الموازنة حسب حجم الطلبات وقيمة السلة كلٌّ على حدة.',
+'MOHAMED SABRI AL-DEIP':'محمد صبري الديب','Case Studies':'دراسات الحالة','Methodology':'المنهجية','Skills':'المهارات','Contact':'التواصل',
+'Financial Reporting & BI Analyst | E-Commerce & Retail Analytics':'محلل التقارير المالية وذكاء الأعمال (BI) | تحليلات التجارة الإلكترونية والتجزئة',
+'I combine 13+ years in enterprise IT systems with 4+ years of MIS reporting to turn omnichannel retail and supply chain data into executive financial reports, margin analysis and budget control, using Power BI, SQL, DAX and Python. Because I understand the systems behind the numbers, I reconcile the data before I report it.':'أجمع بين خبرة تزيد على 13 عاماً في أنظمة تقنية المعلومات المؤسسية وأكثر من 4 سنوات في التقارير الإدارية (MIS)، لأحوّل بيانات التجزئة متعددة القنوات وسلاسل الإمداد إلى تقارير مالية تنفيذية وتحليل لهوامش الربح ورقابة على الموازنات باستخدام Power BI وSQL وDAX وPython. ولأنني أفهم الأنظمة التي تنتج الأرقام، أطابق البيانات قبل إعداد التقارير.',
+'Explore Case Studies':'استعرض دراسات الحالة','CV Available Upon Request':'السيرة الذاتية متاحة عند الطلب',
+'Executive KPI Summary':'ملخص المؤشرات التنفيذية','Years Enterprise IT & MIS':'سنة في تقنية المعلومات ونظم المعلومات الإدارية (MIS)',
+'EBITDA Forecast Accuracy (monthly, simulated dashboard)':'دقة التنبؤ بالأرباح التشغيلية EBITDA (شهرياً، لوحة ببيانات محاكاة)',
+'Reporting Automation':'أتمتة التقارير','ERP Data Reconciliation':'مطابقة بيانات نظام ERP',
+'Executive Case Studies':'دراسات الحالة التنفيذية','Data Integrity & Governance Methodology':'منهجية سلامة البيانات وحوكمتها',
+'1. Reconcile':'1. المطابقة','2. Model':'2. النمذجة','3. Report':'3. إعداد التقارير',
+'Match totals against the ERP and general ledger, and investigate every gap before modeling.':'مطابقة الإجماليات مع نظام ERP ودفتر الأستاذ العام، وفحص كل فرق قبل النمذجة.',
+'Build a star schema with clear facts, dimensions, relationships and a single date table.':'بناء مخطط نجمي (Star Schema) بجداول حقائق وأبعاد وعلاقات واضحة وجدول تاريخ موحد.',
+'Define measures once, validate them against source figures, then design the dashboard.':'تعريف كل مقياس مرة واحدة، والتحقق منه مقابل أرقام المصدر، ثم تصميم لوحة المعلومات.',
+'Core Competencies':'الكفاءات الأساسية','Financial & Commercial Analytics':'التحليلات المالية والتجارية','BI & Data Engineering':'ذكاء الأعمال وهندسة البيانات',
+'FP&A':'التخطيط والتحليل المالي (FP&A)','Budget vs. Actual':'الموازنة مقابل الفعلي','Variance Analysis':'تحليل الانحرافات','Unit Economics':'اقتصاديات الوحدة (Unit Economics)','Retail KPIs':'مؤشرات أداء التجزئة (KPIs)','Credit Risk':'مخاطر الائتمان',
+'Advanced DAX':'DAX المتقدم','ERP Data Integration':'تكامل بيانات ERP',
+'Executive Endorsements':'التوصيات المهنية',
+"Let's Talk About Your Numbers":'لنتحدث عن أرقامكم',
+'Hiring for a Financial Analysis, FP&A or Business Intelligence role? I would welcome a conversation about how I can support your reporting and decision-making.':'هل تبحثون عن مرشح لدور في التحليل المالي أو FP&A أو ذكاء الأعمال؟ يسعدني أن نتحدث عن كيفية دعمي لتقاريركم وقراراتكم.',
+'Email':'البريد الإلكتروني','© 2026 MOHAMED SABRI AL-DEIP':'© 2026 محمد صبري الديب',
+'QMart Retail Intelligence':'QMart لذكاء أعمال التجزئة','ABML FP&A Project':'مشروع ABML للتخطيط والتحليل المالي (FP&A)','Enterprise Financial Suite':'الحزمة المالية المؤسسية','GHB Banking: Credit Risk & Analytics':'مصرف GHB: مخاطر الائتمان والتحليلات',
+'Omnichannel retail: sales, branches, inventory and margin (Simulated Retail Dataset)':'تجزئة متعددة القنوات: المبيعات والفروع والمخزون وهوامش الربح (بيانات تجزئة محاكاة)',
+'Cost control for logistics and supply chain, the backbone of e-commerce (Simulated QAR Dataset, FY2025)':'ضبط تكاليف الخدمات اللوجستية وسلاسل الإمداد، عصب التجارة الإلكترونية (بيانات محاكاة بالريال القطري، السنة المالية 2025)',
+'Accounting profit versus operating cash pressure (Simulated Enterprise Dataset)':'الربح المحاسبي مقابل ضغط السيولة التشغيلية (بيانات مؤسسية محاكاة)',
+'Credit risk skills relevant to FinTech and BNPL (fictional bank, simulated data, QAR)':'مهارات مخاطر الائتمان المرتبطة بالتقنية المالية FinTech وخدمات BNPL (مصرف افتراضي، بيانات محاكاة بالريال القطري)',
+'Revenue 2021–2025':'الإيرادات 2021–2025','Gross Profit 2021–2025':'إجمالي الربح 2021–2025','Gross Margin':'هامش إجمالي الربح (Gross Margin)','Average Order Value':'متوسط قيمة الطلب (AOV)','Repeat Rate':'معدل تكرار الشراء','Top 20% Customer Share':'حصة أعلى 20% من العملاء','Low-Stock Items':'أصناف منخفضة المخزون',
+'EBITDA Margin':'هامش EBITDA','71.1 days':'71.1 يوماً','DSO':'متوسط أيام التحصيل (DSO)','EBITDA Forecast Accuracy':'دقة التنبؤ بـ EBITDA',
+'EBITDA (23.5% margin)':'EBITDA (بهامش 23.5%)','Operating Cash Flow':'التدفق النقدي التشغيلي','AR over 91 days':'ذمم مدينة (AR) متأخرة أكثر من 91 يوماً',
+'Total Revenue 2025 (+11.0% YoY)':'إجمالي الإيرادات 2025 (نمو سنوي 11.0%)','Gross Loans 2025 (+13.0% YoY)':'إجمالي التمويلات 2025 (نمو سنوي 13.0%)','NPL Ratio 2025':'نسبة التمويلات المتعثرة (NPL) 2025','AUM 2025':'الأصول المُدارة (AUM) 2025',
+'Executive Overview':'النظرة التنفيذية','Home':'الرئيسية','Sales & Product Performance':'أداء المبيعات والمنتجات','Store & Regional Performance':'أداء الفروع والمناطق','Customer Analytics':'تحليلات العملاء','Operations':'العمليات',
+'P&L':'قائمة الدخل (P&L)','Variance':'الانحرافات','Cost Control':'ضبط التكاليف','Capex':'النفقات الرأسمالية (Capex)','Working Capital':'رأس المال العامل',
+'Executive P&L Overview':'ملخص قائمة الدخل (P&L)','Cash Flow':'التدفقات النقدية','AR Aging & Collections':'أعمار الذمم والتحصيل',
+'Compliance':'الامتثال','Retail Ops':'عمليات التجزئة المصرفية','Branch P&L':'ربحية الفروع (P&L)','Investments':'الاستثمارات',
+'🎯 1. Business Challenge':'🎯 1. تحدي الأعمال','🗂️ 2. Data Architecture & Modeling':'🗂️ 2. هيكلة البيانات ونمذجتها','📈 3. Financial & Commercial Impact':'📈 3. الأثر المالي والتجاري','✅ 4. Actionable Recommendations':'✅ 4. توصيات قابلة للتنفيذ',
+'Give retail leadership one view of revenue, margin, branch performance, returns and stock risk.':'تزويد قيادة التجزئة برؤية موحدة للإيرادات والهوامش وأداء الفروع والمرتجعات ومخاطر المخزون.',
+'Star-schema retail model covering sales, stores, products, employees, returns and inventory.':'نموذج تجزئة بمخطط نجمي يغطي المبيعات والفروع والمنتجات والموظفين والمرتجعات والمخزون.',
+'Over 2021–2025 the business generated QAR 1,966.7M revenue and QAR 708.2M gross profit. 2025 revenue was QAR 490.1M (+11.5% YoY), 98.0% of the 500M target.':'خلال 2021–2025 بلغت الإيرادات 1,966.7 مليون ريال قطري وإجمالي الربح 708.2 مليون. وبلغت إيرادات 2025 نحو 490.1 مليون ريال بنمو سنوي 11.5%، محققة 98.0% من المستهدف البالغ 500 مليون.',
+'Prioritize replenishment of low-stock lines, address the leading return reasons, and review branches lagging on revenue.':'إعطاء الأولوية لإعادة توريد الأصناف منخفضة المخزون، ومعالجة أبرز أسباب الإرجاع، ومراجعة الفروع المتأخرة في الإيرادات.',
+'Explain why EBITDA missed budget and where cash is tied up.':'تفسير أسباب عدم تحقيق EBITDA للموازنة وتحديد مواضع احتجاز النقد.',
+'FP&A model linking P&L, budget, capex, cash flow, receivables and payables.':'نموذج FP&A يربط قائمة الدخل والموازنة والنفقات الرأسمالية والتدفقات النقدية والذمم المدينة والدائنة.',
+'Revenue QAR 1,058.3M (+9.0% YoY), gross margin 47.9%, EBITDA QAR 313.1M (+12.7%), Net Profit QAR 168.9M. DPO 52.7 days; closing cash QAR 460.4M.':'الإيرادات 1,058.3 مليون ريال قطري (نمو سنوي 9.0%)، وهامش إجمالي الربح 47.9%، وEBITDA ‏313.1 مليون (نمو 12.7%)، وصافي الربح (Net Profit) ‏168.9 مليون. متوسط أيام السداد للموردين (DPO) ‏52.7 يوماً، والرصيد النقدي الختامي 460.4 مليون.',
+'Target cost of services, the main driver of the EBITDA gap, and tighten collections on the largest overdue accounts.':'استهداف تكلفة الخدمات، المحرك الرئيسي لفجوة EBITDA، وتشديد التحصيل من أكبر الحسابات المتأخرة.',
+'The business reports an accounting profit while operating cash is negative and receivables are ageing.':'تسجل المنشأة ربحاً محاسبياً بينما التدفق النقدي التشغيلي سالب وأعمار الذمم المدينة في ارتفاع.',
+'Model linking P&L, budget, cash flow and receivables, with DAX measures for variance and AR aging.':'نموذج يربط قائمة الدخل والموازنة والتدفقات النقدية والذمم المدينة، بمقاييس DAX للانحرافات وأعمار الذمم.',
+'Revenue $14.88M (-13.2% in 2025), gross margin 60.8%, pre-tax profit $3.32M (22.3%). Costs $11.62M vs $11.63M budget (-0.15%, $17.2K saved, 7 accounts over). Net cash flow -$287.6K; $834K of $1.27M receivables is over 91 days; average days to pay 30.5.':'الإيرادات 14.88 مليون دولار (بتراجع 13.2% في 2025)، وهامش إجمالي الربح 60.8%، والربح قبل الضرائب 3.32 مليون (22.3%). التكاليف الفعلية 11.62 مليون مقابل موازنة 11.63 مليون (وفر 17.2 ألف أي 0.15%، مع تجاوز 7 حسابات). صافي التدفق النقدي سالب 287.6 ألف دولار، و834 ألفاً من ذمم قدرها 1.27 مليون متأخرة أكثر من 91 يوماً، ومتوسط أيام السداد 30.5.',
+'Escalate the 91+ day balances first, set credit holds for repeat late payers, and review cash flow alongside profit every month.':'تصعيد الأرصدة المتأخرة أكثر من 91 يوماً أولاً، وإيقاف الائتمان للمتأخرين المتكررين، ومراجعة التدفق النقدي مع الربح شهرياً.',
+'Monitor loan quality, provisioning, AML alerts and branch profitability in one platform.':'متابعة جودة التمويلات والمخصصات وتنبيهات مكافحة غسل الأموال (AML) وربحية الفروع في منصة واحدة.',
+'Star schema with loan snapshots and IFRS 9 stages; DAX for NPL, coverage, new NPL inflow and SLA compliance.':'مخطط نجمي يضم لقطات دورية للتمويلات ومراحل IFRS 9، ومقاييس DAX لنسبة NPL والتغطية والتعثر الجديد والالتزام باتفاقيات الخدمة (SLA).',
+'The 2025 NPL ratio closed at 2.93%, up 1.31 points year on year. In the 2023 credit risk view, SME finance had the highest NPL ratio (2.49%) and home finance the lowest (0.79%).':'أغلقت نسبة NPL لعام 2025 عند 2.93% بارتفاع 1.31 نقطة مئوية على أساس سنوي. وفي صفحة مخاطر الائتمان لعام 2023، سجل تمويل المنشآت الصغيرة والمتوسطة (SME) أعلى نسبة تعثر (2.49%) والتمويل العقاري السكني أدناها (0.79%).',
+'Tighten SME underwriting and monitoring, and watch Stage 2 movement as an early warning.':'تشديد الاكتتاب الائتماني والمتابعة لتمويلات SME، ومراقبة حركة المرحلة الثانية (Stage 2) كإنذار مبكر.',
+'Watch Interactive Demo':'شاهد العرض التفاعلي','View DAX & Documentation':'عرض أكواد DAX والتوثيق'
+};
+const nodes=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+while(w.nextNode()){const n=w.currentNode,k=n.textContent.trim();if(AR[k]&&!n.parentElement.closest('script'))nodes.push([n,n.textContent,n.textContent.replace(k,()=>AR[k])])}
+const btn=document.getElementById('lang'),root=document.documentElement,enTitle=document.title;
+btn.onclick=()=>{const ar=root.lang!=='ar';root.lang=ar?'ar':'en';root.dir=ar?'rtl':'ltr';
+for(const [n,en,tr] of nodes)n.textContent=ar?tr:en;
+btn.textContent=ar?'EN':'عربي';
+document.title=ar?'محمد صبري الديب | محلل التقارير المالية وذكاء الأعمال':enTitle};
+</script>
+<script id="project-links">
+{const L={
+'Masar':['https://youtu.be/64uwIeszpEw','Masar_Delivery_Analytics'],
+'QMart Retail Intelligence':['https://www.youtube.com/watch?v=66CpP-1Vhrk','qmart-retail-intelligence'],
+'ABML_FPA_Project':['https://youtu.be/_bdm-b6mzn8','ABML_FPA_Project'],
+'Enterprise Financial Suite':['https://youtu.be/qQ9BTKNZFec','Financial'],
+'GHB_Banking':['https://www.youtube.com/watch?v=ySFhLj5qMJ0','GHB_Banking_Project']};
+document.querySelectorAll('#list article').forEach(c=>{
+const d=decodeURIComponent(c.querySelector('img.shot').getAttribute('src').split('/')[0]),[demo,code]=c.querySelectorAll('a.btn');
+if(!L[d]||!code)return;
+demo.href=L[d][0];code.href='https://github.com/mohamed-sabri-analyst/'+L[d][1];
+demo.onclick=null;demo.removeAttribute('onclick');demo.removeAttribute('title');
+for(const a of [demo,code]){a.target='_blank';a.rel='noopener';}});}
+</script>
+</body>
+</html>
